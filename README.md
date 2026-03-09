@@ -77,7 +77,7 @@ This type of project is commonly used in **Data Science and Machine Learning por
 
 The project is organized into multiple directories, each serving a specific purpose.
 
-
+```
 Student_Performance_Analysis
 │
 ├── app
@@ -105,7 +105,7 @@ Student_Performance_Analysis
 │
 ├── requirements.txt
 └── README.md
-
+```
 
 Each folder contains specific components used in the machine learning workflow.
 
